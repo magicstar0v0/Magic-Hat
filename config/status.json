@@ -1,0 +1,12 @@
+{
+    "show": {
+        "name": true,
+        "level": true,
+        "favor": true,
+        "hunger": true,
+        "energy": true,
+        "behavior": true,
+        "last_behavior": true,
+        "behavior_time": true
+    }
+}
