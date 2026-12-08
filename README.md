@@ -2,7 +2,7 @@
 
 Magic hat 是一个 Windows 桌面宠物引擎，以下为详细介绍：
 
-![应用图标](assets/app.png)
+![应用图标](docs/appicon.png)
 
 ## 软件内容
 
