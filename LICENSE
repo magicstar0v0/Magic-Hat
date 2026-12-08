@@ -1,21 +1,21 @@
-MIT License
+Copyright (c) 2026 Magic Star. All Rights Reserved.
 
-Copyright (c) 2026 Magic Star
+版权所有 (c) 2026 Magic Star。保留所有权利。
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+1. 授权范围 (Grant of License)
+本软件及相关文档（以下简称“本作品”）仅限个人学习、学术研究及非商业用途免费使用、复制和修改。
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to use, copy, and modify the Software strictly for personal, educational, and non-commercial purposes.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+2. 禁止倒卖与商业用途 (Prohibition of Resale and Commercial Use)
+严禁任何个人或组织在未获得作者书面授权的情况下，将本作品（无论是原始版本还是修改后的版本）用于任何商业用途，包括但不限于：
+- 在任何平台（如闲鱼、淘宝、拼多多、微信群、付费知识星球等）直接或变相出售、倒卖本作品的源码或安装包；
+- 将本作品打包进付费课程、付费合集或商业软件中进行分发；
+- 利用本作品提供收费的代部署、商业 SaaS 服务或盈利性运营。
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+Commercial use, resale, redistribution for a fee, or inclusion of the Software (in original or modified form) in any commercial product, paid course, or paid service is strictly prohibited without prior written permission from the copyright holder.
+
+3. 署名要求 (Attribution)
+任何形式的非商业分发或基于本作品的二次开发，均须保留上述版权声明及本许可条款，并注明原始出处及仓库链接。
+
+4. 免责声明 (Disclaimer)
+本作品按“原样”提供，不附带任何明示或暗示的担保。作者不对因使用本作品而产生的任何直接或间接损失承担责任。
