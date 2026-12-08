@@ -3,7 +3,7 @@
 import os
 
 from PyQt6.QtCore import Qt, QTimer, QUrl
-from PyQt6.QtGui import QDesktopServices, QPixmap
+from PyQt6.QtGui import QDesktopServices
 from PyQt6.QtWidgets import (
     QDialog,
     QHBoxLayout,
@@ -16,6 +16,7 @@ from core import paths
 from config.i18n import tr
 from ui import theme
 from ui.stripes import StripeDialog
+from ui.welcome_art import WelcomeArt
 
 
 BULLET_KEYS = (
@@ -57,18 +58,9 @@ class WelcomeDialog(StripeDialog):
         root.setContentsMargins(18, 18, 18, 18)
         root.setSpacing(18)
 
-        self.illustration = QLabel()
+        # 插画是代码绘制的矢量图，不再加载可替换的图片。
+        self.illustration = WelcomeArt()
         self.illustration.setFixedSize(*ILLUSTRATION_SIZE)
-        self.illustration.setAlignment(Qt.AlignmentFlag.AlignCenter)
-        self.illustration.setStyleSheet("background: transparent;")
-
-        illustration = self._load_illustration()
-
-        if illustration is None:
-            self.illustration.hide()
-        else:
-            self.illustration.setPixmap(illustration)
-
         root.addWidget(self.illustration)
 
         outer = QVBoxLayout()
@@ -150,25 +142,6 @@ class WelcomeDialog(StripeDialog):
         self.move(
             area.center().x() - self.width() // 2,
             area.center().y() - self.height() // 2,
-        )
-
-    def _load_illustration(self):
-        """欢迎插画：assets/welcome.jpg；缺失时退回纯文字。"""
-        path = paths.PROGRAM_DIR / "assets" / "welcome.jpg"
-
-        if not path.is_file():
-            return None
-
-        pixmap = QPixmap(str(path))
-
-        if pixmap.isNull():
-            return None
-
-        return pixmap.scaled(
-            ILLUSTRATION_SIZE[0],
-            ILLUSTRATION_SIZE[1],
-            Qt.AspectRatioMode.KeepAspectRatio,
-            Qt.TransformationMode.SmoothTransformation,
         )
 
     def accept(self):

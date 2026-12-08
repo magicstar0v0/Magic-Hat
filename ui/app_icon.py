@@ -219,12 +219,27 @@ def app_icon():
 
     icon = QIcon()
 
-    # 打包时带上的品牌图标；没有就退回代码绘制的版本。
-    asset = os.path.join(
-        os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
-        "assets",
-        "app.png",
-    )
+    base = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+    # 发布版带的多尺寸图标（白色线稿魔法帽）。
+    ico_path = os.path.join(base, "assets", "app.ico")
+
+    if os.path.isfile(ico_path):
+        source = QIcon(ico_path)
+
+        if not source.isNull():
+            for size in (16, 24, 32, 48, 64, 128, 256):
+                pixmap = source.pixmap(size, size)
+
+                if not pixmap.isNull():
+                    icon.addPixmap(pixmap)
+
+            if not icon.isNull():
+                _CACHE = icon
+                return _CACHE
+
+    # 兼容旧资源：assets/app.png。
+    asset = os.path.join(base, "assets", "app.png")
 
     if os.path.isfile(asset):
         source = QPixmap(asset)
